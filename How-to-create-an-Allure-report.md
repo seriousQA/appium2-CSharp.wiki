@@ -30,5 +30,5 @@ allure open "your\path\to\appium2-CSharp\TestResults\allure-report\"
 
 <img width="1100" height="500" alt="image" src="https://github.com/user-attachments/assets/c0e7203e-e9a9-4bd7-9645-e7f6d196d55b" />
 
-Press <Ctrl+C> to exit
+A4) Press <Ctrl+C> to exit
 
