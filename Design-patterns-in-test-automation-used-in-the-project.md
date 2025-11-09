@@ -1,0 +1,1 @@
+Design patterns in test automation used in the project
