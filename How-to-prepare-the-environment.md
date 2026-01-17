@@ -42,8 +42,9 @@ Check the path of the saved emulator. E.g., "C:\Users\%USERNAME%\AppData\Local\A
  - To start emulator from cmd, type
 ```terminal
 cd "C:\Users\%USERNAME%\AppData\Local\Android\Sdk\tools"
-emulator -avd Medium_Phone_API_33
+emulator -avd Medium_Phone_API_33 -gpu swiftshader_indirect
 ```
+(!) More info about [gpu mode](https://developer.android.com/studio/run/emulator-acceleration?hl=en)
 
  - To stop emulator from cmd, type
 ```terminal
